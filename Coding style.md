@@ -1,5 +1,3 @@
-# BBMOD Coding Style
-
 > ⚠️ **WARNING:** This document is largely unfinished! Please try to combine the info availalbe in here with the actual code available in the repo when making pull requests.
 
 ## Table of Contents
