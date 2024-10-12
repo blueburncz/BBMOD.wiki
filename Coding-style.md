@@ -1,11 +1,7 @@
-> ⚠️ **WARNING:** This document is largely unfinished! Please try to combine the info availalbe in here with the actual code available in the repo when making pull requests.
-
 ## Table of Contents
 
 * [How to use this guide](#how-to-use-this-guide)
-* [Indentation](#indentation)
-* [Line length](#line-length)
-* [Braces](#braces)
+* [Code formatting](#code-formatting)
 * [Naming](#naming)
   * [Local variables](#local-variables)
   * [Global variables](#global-variables)
@@ -24,49 +20,9 @@
 
 This document should by no means be understood as a guide for the perfect GML coding style that everyone should follow in their projects. This is simply a style that BBMOD uses, and for sake of consistency, everyone who wishes to contribute to BBMOD must use the same style.
 
-## Indentation
+## Code formatting
 
-Tabs must be used for all leftmost indentation. The width of one tab should be configured to 4 spaces in your IDE. If you'd like to add whitespace inbetween code to increase readability, always use spaces. Do not leave whitespaces on otherwise empty lines!
-
-## Line length
-
-For all JSDoc, the required maximum line length is 80 characters! For the code itself 100 characters is fine, but try to use less and split long function calls into multiple lines.
-
-## Braces
-
-BBMOD uses Allman style, which means braces are put onto their own lines. The only exception to this are annonymous methods, which follow the K&R style. Please note this does not apply to struct methods!
-
-```gml
-function BBMOD_SomeStruct() constructor
-{
-    static some_method = function ()
-    {
-        // This is good
-    };
-
-    static some_other_method = function () {
-        // This is bad!!!
-    };
-}
-
-do_some_stuff(function () {
-    // This is acceptable if there isn't "too much" code in here...
-});
-
-var _callback = function () {
-    // Same for this one...
-};
-
-do_some_stuff(function ()
-{
-    // No problem with this one...
-});
-
-var _callback2 = function ()
-{
-    // Same for this one...
-};
-```
+BBMOD uses [format-gml](https://github.com/blueburncz/format-gml) to automatically format code, so you don't need to worry about it yourself. (Please make sure to set it up though, before making PRs 🙂) In short, we're using Allman style with tabs for indentation (size 4) and 120 characters line length.
 
 ## Naming
 
